@@ -1,0 +1,30 @@
+# 1. Create a list containing five subject names
+subjects = ['Python', 'DBMS', 'Java', 'Networks', 'AI']
+
+# 2. Display the complete list, number of subjects, and data type
+print("Subjects:", subjects)
+print("Number of subjects:", len(subjects))
+print("Data type:", type(subjects))
+
+# 3. Convert the string "2026" into an integer
+year_str = "2026"
+converted_year = int(year_str)
+
+# 4. Convert the integer 85 into a float
+mark_int = 85
+converted_mark = float(mark_int)
+
+# 5. Display the converted values and their types
+print("Converted year:", converted_year)
+print("Type:", type(converted_year))
+print("Converted mark:", converted_mark)
+print("Type:", type(converted_mark))
+  #output of the code
+  
+Subjects: ['Python', 'DBMS', 'Java', 'Networks', 'AI']
+Number of subjects: 5
+Data type: <class 'list'>
+Converted year: 2026
+Type: <class 'int'>
+Converted mark: 85.0
+Type: <class 'float'>
